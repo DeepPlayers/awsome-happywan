@@ -20,10 +20,14 @@
 
 > Prompt 中的 `@文件名` 对应下列参考图（仓库内为高清版，文件名可能带 `_高清` 后缀）；`图N` 按列表顺序编号。
 
-- 图1：`图1-修女装扮.png` — ![](../assets/pets-halloween-parade/input_images/图1-修女装扮.png)
-- 图2：`图2-木乃伊装扮.png` — ![](../assets/pets-halloween-parade/input_images/图2-木乃伊装扮.png)
-- 图3：`图3-南瓜装扮.png` — ![](../assets/pets-halloween-parade/input_images/图3-南瓜装扮.png)
-- 图4：`图4-幽灵装扮.png` — ![](../assets/pets-halloween-parade/input_images/图4-幽灵装扮.png)
+- 图1：`图1-修女装扮.png` 
+  ![](../assets/pets-halloween-parade/input_images/图1-修女装扮.png)
+- 图2：`图2-木乃伊装扮.png` 
+  ![](../assets/pets-halloween-parade/input_images/图2-木乃伊装扮.png)
+- 图3：`图3-南瓜装扮.png` 
+  ![](../assets/pets-halloween-parade/input_images/图3-南瓜装扮.png)
+- 图4：`图4-幽灵装扮.png` 
+  ![](../assets/pets-halloween-parade/input_images/图4-幽灵装扮.png)
 
 ## 输出视频
 
