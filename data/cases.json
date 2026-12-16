@@ -1,0 +1,631 @@
+{
+  "meta": {
+    "model": "HappyWan (happywan / happywan-prime)",
+    "case_count": 15,
+    "source_doc": "https://alidocs.dingtalk.com/i/nodes/1OQX0akWmX12O7YqTqwN6oOo8GlDd3mE"
+  },
+  "cases": [
+    {
+      "id": "girl-100-years-of-cinema",
+      "category": "cinematic-live-action",
+      "category_zh": "电影级画面质感",
+      "title_zh": "同一个女孩的一百年电影史",
+      "scene": "真人短片",
+      "prompt": "参考图对应关系：图1=@08_00_女主角色锁定_2020年代.png（2020年代人物身份锁定，含面部特写与全身正背面）；图2=@08_01_1920年代服装.png；图3=@08_02_1940年代服装.png；图4=@08_03_1950年代服装.png；图5=@08_04_1970年代服装.png；图6=@08_05_1990年代服装.png；图7=@08_06_近未来服装.png。\n\n《同一个女孩的一百年电影史》生成一支30秒、16:9、24fps的电影感视觉短片《同一个女孩的一百年电影史》。全片唯一女主始终使用 @08_00_女主角色锁定_2020年代.png 作为最高优先级人物身份参考：同一张脸、同一年龄、同一身高体型、同一核心发型特征与人物气质。时代变化允许更换服装，但不能换脸、改年龄、改身材比例，也不能让人物变成不同演员。整支片子不是六段独立视频，而是同一个女孩在一次持续向前的行走中穿过约一百年的电影史。每个时代之间都保持动作连续：上一时代迈出的脚，下一时代自然落地；身体朝向、步速、手臂摆动、视线前后连贯。时代切换主要通过路人遮挡、建筑遮挡、车体遮挡、玻璃反射、曝光变化与人物连续运动完成，禁止黑场硬切。全片无画面字幕、无年份、无Logo、无水印。\n\n## BGM整体设计\n整支影片使用同一个4音符旋律主题贯穿30秒，但随着年代不断重新编曲。1920年代：单声道旧钢琴，带极轻机械放映机质感。1940年代：低沉弦乐、闷音铜管、刷镲，黑色电影悬疑气息。1950年代：弦乐扩大，加入明亮木管与宽阔管弦乐。1970年代：模拟贝斯、真实鼓组与少量铜管，颗粒感更强。1990年代：轻Lo-fi电子鼓、软合成器与私人DV质感。2020年代：宽广、干净、细腻的现代电影配乐，钢琴主题回归。近未来：钢琴音符被拆解成细微电子颗粒与空间氛围。最后0.5秒所有配器消失，只剩最开始的一个钢琴音。音乐始终连续，不要每换一个年代就重新起一首歌。\n\n## 旁白\n年轻女性旁白，平静、克制、略带回忆感，不像纪录片解说。约2秒：\"一百年，人们一直在拍同一个世界。\"约11秒：\"只是光，变了颜色。\"约21秒：\"镜头越来越自由。\"约27秒：\"可我们，还是在寻找同一个人。\"\n\n## 0—2秒｜她\n现代中性电影画面。女孩以 @08_00_女主角色锁定_2020年代.png 为准，从城市街道远处向摄影机走来。她穿图中2020年代服装：米白衬衫、深色高腰长裤、黑色皮鞋。摄影机正面对她缓慢倒退，与她保持约三米距离。第一秒不要任何年代滤镜：真实皮肤、真实头发、真实布料。女孩表情平静，略带若有所思。她右脚落地、左脚抬起，在左脚迈出的过程中，现代色彩开始逐渐从画面消退。音乐只有四个很轻的钢琴音。旁白：\"一百年，人们一直在拍同一个世界。\"\n\n## 2—6秒｜1920年代默片\n女孩身份仍严格沿用 @08_00_女主角色锁定_2020年代.png，但服装切换为 @08_01_1920年代服装.png。换装必须发生在连续运动中，不能换脸、换体型或重置姿态。左脚落地时世界已进入1920年代默片：银盐黑白、高反差、高光略发白、真实粗颗粒、极轻曝光闪动、轻微机械摄影节奏感。街道逐渐变为砖石建筑、石板路、早期汽车、电线杆与旧式橱窗，避免大量可读文字。摄影机从正面倒退逐渐减速。女孩从中远景慢慢靠近，一辆老式汽车从后景横向经过，她自然侧目看一眼，再继续前进。BGM是同一旋律的旧钢琴版本，背景加入极轻胶片放映机\"哒哒\"机械声。约5秒，一名旧时代路人从镜头前近距离经过，身体暂时遮满镜头，以此完成下一时代过渡。\n\n## 6—10秒｜1940年代黑色电影\n遮挡结束后，人物身份继续锁定 @08_00_女主角色锁定_2020年代.png，服装切换为 @08_02_1940年代服装.png。同一步继续落下，时间已进入1940年代夜晚。黑白影像更加浓重，湿润街道、强烈明暗对比、硬侧光、薄雾、汽车前灯与百叶窗状光影共同形成黑色电影气质。摄影机从右前方略低位置跟随。女孩走进一束硬光，鼻梁、眼睛、嘴唇短暂被照亮，下一步重新进入阴影；建筑窗格阴影缓慢从她脸上滑过。BGM加入低沉弦乐、闷音铜管和刷镲，脚步声更清晰。女孩经过街角自然转弯，摄影机跟随完成转向；一根黑色街灯柱从画面中央划过并遮挡镜头。\n\n## 10—14秒｜1950年代彩色宽银幕\n灯柱离开镜头，同一人物仍锁定 @08_00_女主角色锁定_2020年代.png，服装切换为 @08_03_1950年代服装.png。黑白突然获得1950年代早期彩色电影的浓郁色彩：饱满红、翠绿、温暖肤色、纯净蓝天、高光柔和扩散。街道变得明亮宽阔，出现老式轿车与更华丽的都市商业街环境。摄影机转为平行侧跟，女孩从画面左侧向右侧行走。身后一辆鲜艳老式轿车缓慢经过，车身反射她的侧脸。BGM展开为宽阔弦乐和明亮木管。旁白：\"只是光，变了颜色。\"女孩轻轻抬头看向阳光，眼睛微微眯起，不夸张微笑。约13秒，一辆大型老式公交车从女孩与摄影机之间横向驶过，车身完全挡住画面。\n\n## 14—18秒｜1970年代东亚都市胶片\n公交车尾部离开后，同一个女孩继续前进，身份锁定 @08_00_女主角色锁定_2020年代.png，服装切换为 @08_04_1970年代服装.png。环境进入1970年代东亚繁华街区：35mm彩色胶片颗粒，暖黄高光、略青绿暗部、旧镜头轻微柔化、真实灯光溢出、轻微肩扛呼吸感。街道更拥挤，旧式商店、巴士、自行车、人群与密集建筑共同出现。女孩穿过人群，摄影机被路人自然遮挡，偶尔只能看到半张脸，下一秒重新找到她。镜头不必始终完美，要像摄影师真的在人群中追随她。BGM进入模拟贝斯、真实鼓组和少量铜管，同一旋律主题仍然可辨。女孩从摄影机旁边走过，摄影机自然转身跟上，从正侧面连续变成背后跟拍。前方出现大型玻璃旋转门，女孩进入，摄影机跟着旋转；玻璃反射中短暂出现两三个重叠倒影，并利用旋转反射完成下一阶段转场。\n\n## 18—22秒｜1990年代DV\n旋转门另一端出来时，人物身份仍以 @08_00_女主角色锁定_2020年代.png 为准，服装切换为 @08_05_1990年代服装.png。城市连续不变，但影像变成1990年代DV：较窄动态范围、亮部轻微溢出、暗部细小电子噪点、稍冷白平衡、运动时轻微数字拖影。不要故意做损坏录像带。摄影机距离女孩更近，手持跟在她旁边，带私人录像与独立电影感。女孩边走边转头看镜头一眼，不到一秒，像普通人发现有人在拍自己，随后移开视线继续走。BGM变成轻Lo-fi电子鼓、软合成器和私人录像质感。女孩走下地下通道楼梯，摄影机跟随，画面随脚步有细微真实起伏。旁白：\"镜头越来越自由。\"她从地下通道尽头走向一片强烈白光，整个画面自然过曝。\n\n## 22—26秒｜2020年代数字电影\n过曝恢复细节后，人物继续锁定 @08_00_女主角色锁定_2020年代.png，并重新穿回该图中的2020年代服装：米白衬衫、深色高腰长裤、黑色皮鞋。现代高端数字电影质感：高动态范围、自然肤色、细腻皮肤纹理、柔和高光滚降、干净暗部、真实浅景深、现代玻璃与金属材质，颜色克制为灰蓝、银色与真实肤色。BGM中的Lo-fi噪点消失，钢琴主题回归，下方加入现代弦乐和空气感电子铺底。摄影机从女孩背后稳定跟随，逐渐加速来到侧面，再超过她，完成一个平滑半环绕，最后回到她正前方。整个运动中女孩步速不变。旁边玻璃幕墙倒映她：不同玻璃区域依次短暂映出1920年代、1950年代、1970年代、1990年代影像质感下的同一张脸，但现实中永远只有一个女孩。\n\n## 26—29秒｜近未来电影语言\n人物仍然锁定 @08_00_女主角色锁定_2020年代.png，服装切换为 @08_06_近未来服装.png。现代城市没有突然变成赛博朋克，未来感通过影像语言本身发生：建筑更简洁，玻璃反射出现不可能的空间深度，远处灯光之间出现极淡体积光层，现实世界与计算影像边界逐渐消失。禁止霓虹堆砌、HUD与廉价科技UI。摄影机从女孩眼睛高度缓慢升高到约四米，同时保持朝向她。女孩继续走两步，发现摄影机升高后停下，抬头。BGM把钢琴主题逐渐拆成细小电子颗粒，空间感变得更空旷。旁白：\"可我们，还是在寻找同一个人。\"周围玻璃建筑中，同时出现六个年代不同影像介质下的她；所有倒影必须保持 @08_00_女主角色锁定_2020年代.png 的同一身份，只改变年代服装和影像质感。\n\n## 29—30秒｜回到最开始\n所有未来视觉慢慢消失。BGM中电子、弦乐与节奏全部退出，只剩最开始的旧钢琴。女孩仍然抬头。画面一点点重新变成1920年代黑白胶片，同时她的服装视觉短暂回归 @08_01_1920年代服装.png。她轻轻眨一次眼。\"咔哒。\"像老式摄影机停机。最后一个钢琴音。切黑。\n\n## 最高优先级约束\n1. @08_00_女主角色锁定_2020年代.png 是人物身份唯一基准，所有年代都必须保持同一张脸、同一年龄、同一身高体型、同一核心发型特征。\n2. 各年代服装只按对应资产切换：1920s：@08_01_1920年代服装.png；1940s：@08_02_1940年代服装.png；1950s：@08_03_1950年代服装.png；1970s：@08_04_1970年代服装.png；1990s：@08_05_1990年代服装.png；2020s：@08_00_女主角色锁定_2020年代.png；近未来：@08_06_近未来服装.png\n3. 换装只能发生在遮挡、曝光、反射或连续动作中，不能像人物瞬间刷新皮肤。\n4. 时代变化同时体现在场景美术、影像介质、光线、色彩、摄影运动、背景人物、车辆、建筑、声音与BGM编曲。\n5. 禁止换脸、年龄变化、身材变化、生成不同演员、动作断裂、黑场换年代、卡通化、静态照片化、字幕、Logo、水印。",
+      "section_notes": [
+        "皮肤、材质与画面细节表现细腻，光影氛围和粒子光效增强视觉吸引力。",
+        "场景：真人短片、动漫作品、品牌广告、UGC 内容。"
+      ],
+      "output_notes": "画面质感好，镜头细节更多，光影氛围更好，更有电影感",
+      "input_images": [
+        {
+          "name": "08_00_女主角色锁定_2020年代_高清.png",
+          "resourceId": "bd6a7836-1a95-4ed5-897f-630f2f402794",
+          "size": 2332044,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_00_女主角色锁定_2020年代_高清.png"
+        },
+        {
+          "name": "08_01_1920年代服装_高清.png",
+          "resourceId": "3f8bf430-0d8e-46da-b1e2-affa07bd7ae4",
+          "size": 1524273,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_01_1920年代服装_高清.png"
+        },
+        {
+          "name": "08_02_1940年代服装_高清.png",
+          "resourceId": "4663361e-82a5-4515-ab79-009222ad320d",
+          "size": 1494474,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_02_1940年代服装_高清.png"
+        },
+        {
+          "name": "08_03_1950年代服装_高清.png",
+          "resourceId": "590a44b5-fe6a-42ac-9b32-a3e701bf54e9",
+          "size": 1361819,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_03_1950年代服装_高清.png"
+        },
+        {
+          "name": "08_04_1970年代服装_高清.png",
+          "resourceId": "52b6b5b1-54b1-41b0-b4bc-e0e0084b65af",
+          "size": 1685189,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_04_1970年代服装_高清.png"
+        },
+        {
+          "name": "08_05_1990年代服装_高清.png",
+          "resourceId": "496fb6cd-e6ce-45cc-a66a-9dad3450f708",
+          "size": 1567272,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_05_1990年代服装_高清.png"
+        },
+        {
+          "name": "08_06_近未来服装_高清.png",
+          "resourceId": "ee09f438-3226-44ef-9a1f-783bb41ddb98",
+          "size": 1213638,
+          "file": "assets/girl-100-years-of-cinema/input_images/08_06_近未来服装_高清.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "同一个女孩的一百年电影史.mp4",
+          "resourceId": "e1885df8-fd68-4e5d-a8fb-fc7c35ea0ee4",
+          "size": 80486750,
+          "file": "assets/girl-100-years-of-cinema/output_videos/同一个女孩的一百年电影史.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "beast-girl-toon-shading",
+      "category": "cinematic-anime",
+      "category_zh": "电影级画面质感",
+      "title_zh": "神兽少女三渲二短片",
+      "scene": "动漫",
+      "prompt": "参考 {{Image 4}} 的画风和配色，blend 制作三渲二风格，保留大笔触效果。大光圈拍摄，浅景深，虚化背景，三渲二动画特效。\n\n{{Image 2}} 趴在 {{Image 4}} 的场景中，{{Image 1}} 外貌特征的女孩、穿着 {{Image 3}} 的服装，靠在 {{Image 2}} 的身上，伸手抚摸 {{Image 2}} 神兽的头。场景中飘着浅紫色花瓣，云雾飘动。侧机位拍摄。\n\n镜头跟随 {{Image 1}} 外貌特征、穿着 {{Image 3}} 服装的女孩跳上 {{Image 2}} 的背。特写 {{Image 2}} 身上的机械齿轮快速转动。\n\n她骑着 {{Image 2}} 在高低落差极大的 {{Image 4}} 风格的场景中自由奔跑、跳跃越障碍，来到场景的最高处。\n\n过肩机位拍摄，空间中出现一个巨大的圆形时光传送隧道，在 {{Image 1}} 面部特征、穿着 {{Image 3}} 的女孩面前快速旋转，浅紫色粒子 Houdini 流体特效。\n\n整个视频只要音效，不要背景音乐。",
+      "section_notes": [],
+      "output_notes": "光影、色彩和镜头质感是 HappyWan 最突出的能力，细节丰富细腻，很多镜头可以直接进成片。 / 「骑神兽越障」：读懂参考图里的宫殿，随方向转换调整透视，空间感和画面质感都很足。",
+      "input_images": [
+        {
+          "name": "女孩面部参考-去水印高清.png",
+          "resourceId": "65f159b0-c343-46d5-a200-a6d5de17f0fc",
+          "size": 13058216,
+          "file": "assets/beast-girl-toon-shading/input_images/女孩面部参考-去水印高清.png"
+        },
+        {
+          "name": "服装参考-去水印高清.png",
+          "resourceId": "b2d8e7df-bd97-41c0-a433-dc5e90869978",
+          "size": 11090700,
+          "file": "assets/beast-girl-toon-shading/input_images/服装参考-去水印高清.png"
+        },
+        {
+          "name": "机械神兽参考-去水印高清.png",
+          "resourceId": "6baa768a-453f-4149-8523-28b8a2658604",
+          "size": 10993049,
+          "file": "assets/beast-girl-toon-shading/input_images/机械神兽参考-去水印高清.png"
+        },
+        {
+          "name": "场景画风参考-去水印高清2.jpeg",
+          "resourceId": "3e47a68e-5207-40dd-9971-170579253af1",
+          "size": 10790684,
+          "file": "assets/beast-girl-toon-shading/input_images/场景画风参考-去水印高清2.jpeg"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "神兽少女-三渲二短片.mp4",
+          "resourceId": "b117b846-acb8-413d-ad92-611aee5003e6",
+          "size": 52659766,
+          "file": "assets/beast-girl-toon-shading/output_videos/神兽少女-三渲二短片.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "y2k-duo-girlgroup-mv",
+      "category": "dynamic-dance-y2k",
+      "category_zh": "动态表现力",
+      "title_zh": "Y2K 双人女团 MV",
+      "scene": "跳舞场景",
+      "prompt": "核心设定】制作一支 30 秒、复古 Y2K 风格的双人女子流行组合音乐 MV。整体视觉参考 1999–2002 年欧美流行音乐电视 MV，融合现代电影级制作质量。画面以高饱和糖果色摄影棚为主要视觉语言：泡泡糖粉色 × 电光钴蓝 × 镜面银色核心视觉关键词：Y2K、1999 Music Television、Bubblegum Pop、Retro Futurism、双人女团、同步舞蹈、鱼眼镜头、Punch Zoom、节拍硬切、VHS Broadcast、模拟磁带颗粒、镜面地面、高光妆容、彩色摄影棚。视频总时长 30 秒。采用 12 个连续镜头段落。剪辑具有强烈的音乐节拍感，但人物动作必须保持真实物理运动，不出现机械式动作。【角色锁定】>>>20 多岁的女性流行歌手。气质：俏皮、自信、活力、带有轻微叛逆感。 >>>20 多岁的女性流行歌手。气质：冷酷、强势、神秘、具有舞台掌控力。【绝对人物锁定】 >>> 与 >> 必须在整个 30 秒视频中保持 100% 同一人物身份。禁止：脸部变化、五官变化、发型变化、年龄变化、身体比例变化、服装变化、人物替换、人物融合、人物复制双人镜头中默认： >>> 左侧， >>> 右侧。除非明确描述两人交叉移动，否则禁止左右位置错误。全片只允许出现这两名女性。禁止第三人物出现。【场景设计】整个 MV 使用三个固定摄影棚场景。SET A｜BUBBLEGUM PINK泡泡糖粉色无缝弧形背景。高光反射地面。背景墙上排列两排圆形摄影棚灯泡。明亮、甜美、高饱和。灯泡产生柔和的背光和镜头光晕。SET B｜ELECTRIC COBALT BLUE电光钴蓝色无缝弧形背景。地面中央存在一个非常明确的硬质白色圆形聚光灯。背景极简。视觉类似 999 年流行音乐节目中的舞蹈棚。SET C｜CHROME SILVER从地面一直延伸至天花板的银色雨丝帘。镜面地面。大量细小的银色高光随着人物运动产生闪烁。具有明显 Y2K Chrome Future 视觉。【摄影机语言】镜头必须具有明显的 1999 年音乐电视摄影语言。允许使用：鱼眼广角、低机位、快速推拉、Punch Zoom、快速横摇、短距离跟拍、近距离人像特写、全身固定镜头。镜头一旦进入一个片段：保持该片段内部镜头参数稳定，不发生无意义焦段漂移。运动摄影必须有明确目的。禁止：随机晃动、AI 镜头漂移、人物周围无意义旋转、突然变焦、无理由变焦、空间方向混乱。【音乐】原创 Y2K Bubblegum Dance-Pop Instrumental。120 BPM。四四拍。四拍底鼓。明亮的复古合成器。轻快的电子贝斯。清脆的打击乐。加入非常轻微的模拟磁带噪声。全程：无歌词、无人声、无演唱。两位女孩始终闭嘴。不进行口型同步。所有情绪通过：眼神、表情、手势、身体律动、舞蹈。【30秒动作与镜头时间轴】00.0–02.5s｜镜头 01SET A｜鱼眼广角｜低机位｜双人全身视频第一帧直接出现两位女孩。>>> 位于画面左侧。>>> 位于画面右侧。两人相距约 0.5 米。面对镜头。保持镜像开场姿势：内侧手放在腰部，外侧手臂向上抬起。第一拍：两人同时定格。第二拍开始：两人同步 bounce groove。肩膀、膝盖、腰部随着音乐产生真实重量转移。摄影机缓慢向前推进约 10%。镜头具有明显鱼眼桶形畸变。02.5 秒硬切。02.5–05.0s｜镜头 02SET A｜47°｜中景两人开始第一组同步手部舞蹈。双手从胸前向外打开。手腕快速翻转。手臂形成连续波浪。随后同时指向镜头。最后一个动作精准停在重拍。两人表情自信。>>> 露出俏皮笑容。 >>> 保持冷酷、带攻击性的眼神。镜头轻微快速 Push In。05.0 秒硬切。05.0–07.5s｜镜头 03SET B｜29°｜>>> 单人 >>> 独自站在白色聚光灯圆圈中央。黑色长发自然垂落。进行精准的指向镜头手部编舞：指向镜头 → 手掌翻转 → 手臂交叉 → 快速打开。摄影机进行一次明显的 Punch Zoom。Zoom 必须准确落在音乐重拍。她保持冷静、强势的眼神。07.5 秒硬切。07.5–0.10s｜镜头 04SET C｜47°｜< >>> 单人全身>>> 从银色雨丝帘前方快速转身。粉色长发完成一次完整的大幅度甩发。头发具有真实惯性：头部先转动。头发延迟跟随。甩过身体之后继续摆动。随后她向摄影机快速走来。链条腰带随着脚步产生明显摆动。摄影机同步向后退。保持人物画面比例稳定。银色雨丝帘产生细微波动和高光闪烁。10.0 秒硬切。10.0–12.5s｜镜头 05SET B｜8°｜双人极近距离特写两位女孩脸颊靠近。 >>> 左侧。>>> 右侧。两人的脸填满画面。柔和风吹过。粉色与黑色长发轻轻飘动。银色亮片眼影反射摄影棚灯光。两人同时向镜头靠近一点。然后同时微微歪头。保持自信微笑。画面具有 2000 年代流行 MV 美容广告般的高光泽质感。2.5 秒硬切。12.5–15.0s｜镜头 06SET A｜47°｜双人全身进入第一段完整副歌舞蹈。三拍连续动作：第一拍：两人手臂向上形成波浪。第二拍：同时快速旋转半圈。第三拍：全身向下压低重心。第四拍：突然向镜头方向定格。动作必须高度同步。脚步落地具有真实重量。衣服、项链、链条腰带产生自然惯性。15.0 秒硬切。15.0–17.5s｜镜头 07SET C｜鱼眼广角｜快速移动镜头两人从画面两侧向中央移动。>>> 从左侧。 >>> 从右侧。两人同时向中央靠近。完成一次镜像交叉动作。身体经过彼此前方后重新回到：>>> 左侧。 >>> 右侧。摄影机进行一次快速横向移动。镜面地面出现两人的动态倒影。银色雨帘在背景中闪烁。17.5 秒硬切。17.5–20.0s｜镜头 08SET B｜29°｜ >>> 单人中景>>> 做第二段个人舞蹈。右手快速指向镜头。左手从肩膀滑过。身体完成一次肩部 Isolation。随后快速转身。黑色长发因为惯性产生明显延迟。她突然回头直视镜头。在重拍瞬间定格。摄影机执行一次短促 Punch Zoom。20.0 秒硬切。20.0–22.5s｜镜头 09SET C｜47°｜ >>> 单人中近景 >>> 对着镜头露出俏皮、自信的笑容。粉色长发自然落在肩膀两侧。她先向左侧甩头。随后快速向右侧甩头。头发产生明显跟随惯性。链条项链与链条腰带随着动作摆动。她用手指向镜头。随后快速做出一个小幅度 Hip Groove。镜头向前快速推进。22.5 秒硬切。22.5–25.0s｜镜头 10SET A｜47°｜双人全身｜最终副歌高潮两人回到 Set A。开始整支 MV 最强的一段同步舞蹈。动作连续：双臂波浪 → 肩部律动 → 左右换重心 → 快速旋转 → 双手交叉 → 向镜头一步 → 同步定格。两人的动作高度同步。身体重量真实。脚跟落地有明显冲击。头发、项链、衣物产生自然惯性。最后一个动作：两人同时向镜头伸手。手掌距离镜头非常近。随后突然 Freeze。25.0 秒硬切。25.0–27.5s｜镜头11 SET C｜47°｜双人中远景两人肩并肩向摄影机走来。 >>> 左侧。 >>> 右侧。步伐完全同步。每一步都踩在音乐节拍上。两人的手臂同步摆动。粉色长发与黑色长发随着步伐上下摆动。摄影机缓慢向后移动。镜面地板呈现完整的脚步倒影。银色雨丝帘产生闪耀的反射。两人始终直视镜头。27.5 秒硬切。27.5–30.0s｜镜头 12｜FINAL SHOTSET A｜47°｜双人全身｜最终定格两人回到粉色摄影棚。背靠背站立。<< <<<image_2>>>>>> 左侧。 >>> 右侧。两人同时转头看向镜头。然后摆出最终舞台 Pose：>>> 一只手放在腰部，另一只手向外伸展。 >>> 一只手放在腰部，另一只手向上伸展。两人背靠背形成强烈的镜像构图。摄影机快速向后拉远。从中景快速拉至完整全身。最后一个音乐重拍：两人同时 Freeze。画面瞬间产生一次强烈的摄影机闪光。白色闪光快速扫过整个画面。随后画面冻结约 0.2 秒。最终定格在：泡泡糖粉背景 + 两位女孩 + 镜像 Pose + Y2K MV 高饱和视觉。30.0 秒结束。【动作物理要求】所有舞蹈必须遵循真实人体运动规律。动作不能像 AI 生成的机械动画。必须表现：真实重心转移；真实脚步落地；膝盖弯曲；脚跟冲击；肩部 Isolation；腰部跟随；头发惯性；衣物惯性；项链摆动；链条腰带摆动；裙摆轻微运动；鞋底与地面接触。头发运动必须遵循：头部先运动 → 头发延迟 → 发丝跟随 → 最后自然回弹停止。禁止头发瞬间改变方向。禁止头发穿过身体。禁止项链穿模。禁止链条腰带穿过身体。【剪辑要求】整体采用：1999–2002 年 Y2K Music Television MV 剪辑语言。剪辑节奏：快速、直接、充满能量。硬切必须尽可能落在音乐 Downbeat。Punch Zoom 必须与音乐重拍同步。禁止溶解。禁止慢速淡入淡出。禁止电影式长镜头。禁止无意义空镜。第一帧直接进入人物。最后一拍精准结束。【灯光要求】整体采用高调摄影棚灯光。大型柔光正面 Key Light。皮肤具有漂亮、自然的高光。保持现代高清皮肤细节。Set A：粉色背景 + 灯泡轮廓光 + 柔和 Bloom。Set B：钴蓝背景 + 白色硬质圆形 Spotlight。Set C：银色雨帘 + 数百个高光反射。整体曝光明亮。色彩鲜艳。不要阴暗。不要恐怖。不要电影 Noir。不要低饱和。【画面质感】现代高规格数字摄影基础。保留真实皮肤纹理和人物细节。在此基础上叠加：999 Broadcast TV Grain；轻微 VHS Tape Texture；细微 Chroma Bleeding；Soft Highlight Bloom；Fine Analog Grain；轻微 Interlace Flicker；轻微旧电视信号质感。但是：不能过度 VHS。不能让画面模糊。不能严重失真。人物脸部必须保持高清。人物五官必须清晰。整体效果：现代 4K 制作质量 + 1999 年音乐电视录像带质感。【最终视觉关键词】Y2K POP MV，999 MUSIC TELEVISION，BUBBLEGUM POP，RETRO FUTURISM，TWO FEMALE POP STARS，SYNCHRONIZED CHOREOGRAPHY，PUNCH ZOOM，FISHEYE LENS，CANDY COLOR STUDIO，PINK，COBALT BLUE，CHROME SILVER，MIRROR FLOOR，SILVER RAIN CURTAIN，HIGH KEY LIGHTING，GLOSSY MAKEUP，ANALOG BROADCAST GRAIN，VHS TEXTURE，MODERN 4K CINEMATIC QUALITY，FAST HARD CUTS，20 BPM，REALISTIC PHYSICS，NATURAL HAIR MOTION，PERFECT CHARACTER CONSISTENCY。绝对限制：只有两位女性角色。>>> 与 >>> 身份全程锁定。不换脸。不换装。不增加人物。不生成第三人物。不改变发色。不改变发型。不改变服装。不改变饰品。不改变年龄。不改变人物比例。双人镜头保持 >>> 左、 >> 右。无对白。无歌词。无口型。无第三人物。无场景突然变化。无随机镜头漂移。无慢动作。无人物穿模。无肢体畸变。无多余手指。无多余肢体。无面部变形。全片保持真实、连贯、高能量的 Y2K 双人女子流行 MV。",
+      "section_notes": [
+        "打斗、冷兵器等特殊&高动态场景下动作连贯流畅，走位与镜头衔接流畅，真实感强。情绪演绎和微表情感染力强。",
+        "MV场景指定音乐对口型准确、表演富有感染力。",
+        "场景：运动片段、打斗片段、动作短剧、角色表演、MV制作"
+      ],
+      "output_notes": "整体表现优于对照模型，画面质量、镜头动态与动作流畅度是主要优势",
+      "input_images": [
+        {
+          "name": "Y2K女团MV参考-黑发女孩-去水印高清.png",
+          "resourceId": "ca947458-1f8c-408c-884e-18f2937db842",
+          "size": 3072179,
+          "file": "assets/y2k-duo-girlgroup-mv/input_images/Y2K女团MV参考-黑发女孩-去水印高清.png"
+        },
+        {
+          "name": "Y2K女团MV参考-粉发女孩-去水印高清.png",
+          "resourceId": "8bed91af-26a5-425b-84a6-4a8538de8af1",
+          "size": 3497786,
+          "file": "assets/y2k-duo-girlgroup-mv/input_images/Y2K女团MV参考-粉发女孩-去水印高清.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "Y2K双人女团MV-30s.mp4",
+          "resourceId": "bf3ef144-4da5-4352-b254-f29c4b6601a6",
+          "size": 99958958,
+          "file": "assets/y2k-duo-girlgroup-mv/output_videos/Y2K双人女团MV-30s.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "sunlit-dance-loft-mv",
+      "category": "dynamic-dance-loft",
+      "category_zh": "动态表现力",
+      "title_zh": "阳光舞房 MV 清新版",
+      "scene": "跳舞场景",
+      "prompt": "30s photoreal live-action music video. Hard cuts only. No typography, no logos, no on-screen text, no advertising, no product. Original only.\n\nIDENTITY: @Image1 is the only identity for the female lead, always in C-position. Lock her face, long wavy dark-brown hair with airy bangs, soft natural makeup, small flower earrings, delicate butterfly necklace, white ribbed long-sleeve knit top with light-blue trim at the scoop neckline, light-wash high-waist wide-leg jeans with lace-up ribbon bows at the hems, and white sneakers. Do not copy the asset sheet's rest face, head angle or three-view pose. She performs: living eyes, real breath, bright energized expression, hair that swings with real weight. No celebrity likeness.\n\nExactly four backup dancers in all black with wide-brimmed hats. Their faces stay hidden under the brims. They orbit her, sometimes in tight unison, sometimes in a loose groove. Black costumes punch cleanly against the bright airy space.\n\nWORLD: A sunlit modern minimalist dance loft in daytime. Floor-to-ceiling glass windows with sheer white curtains breathing in a light breeze, warm white walls, pale oak floor with a soft mirror-like sheen, a few potted green plants, one long low bench. Empty of other people. Palette: cream white, soft daylight, pale denim blue echoes of her jeans, warm wood. Photoreal, sharp, clean, luminous, high-key natural light with gentle sun patches on the floor.\n\nCAMERA: 24mm, 35mm, 50mm. One bold camera move at a time, always answering the body. Relaxed groove = smooth dolly. Unison hit = punch-in. Hair flip = curved whip that travels with the hair. Group advance = low reverse-track. Final pose = crash-in and hard stop. The lead stays large: waist-up or chest-up for most of the film. One tight face close-up only. A brief wider view only at the first reveal and at the start of the last space shot, and even then she stays clearly readable, never a tiny figure in a big room. No slow motion. No endless spin.\n\nMUSIC: Rhythmic instrumental beat only, clean modern pop-funk groove with crisp claps and a warm bass line. No lyrics, no sung words, no spoken lines in any language. Tiny bright accents only - a short finger-snap, a soft chime or a single muted guitar tick - on the first lock, the stomp lock, the hair flip, and the final pose.\n\nPERFORMANCE: Real weight, real foot contact, sneakers gripping the oak floor, long hair and wide jean hems that move with the body. Tight unison and loose groove alternate. The lead stays dominant and close, fresh and playful. The backup dancers are precise in unison and easy when loose, faces always under the brims.\n\n0.0-2.8s: [35mm hook] Close on a sheer white curtain glowing with sunlight, her silhouette fragmented behind it, four black wide-brim dancers faintly moving with her. The camera rushes past the curtain into a clear view of the bright loft - the first brief wider reveal, she stays large and readable. She is already in a loose, stylish groove in the open floor, C-position, the four dancers drifting around her, not yet in unison.\n\n2.8-6.6s: [24mm low] Hard cut, low on the pale oak floor, sneaker soles and sun patches in the foreground, her wide jean hems swaying over the sneakers. She stays in that easy groove; the camera dollies smoothly with her, subject large. On a beat with a crisp finger-snap accent, they all snap into tight unison. The camera punch-ins on the lock, then rushes low along the floor toward her and stops at a medium-low angle, waist-up. She hits a shoulder, then a hip; the four dancers match her, faces hidden.\n\n6.6-10.4s: [35mm smooth dolly, then punch-in] Hard cut. They travel across the loft in a loose, stylish walk-groove, she dominant and large, the four drifting with her, curtains and plants sliding past in the background. The camera dollies smoothly with the relaxed movement. She rolls through the body into a sharp chest isolation and a stomp, sneaker squeaking softly on wood. On the stomp they snap back into tight unison; a short clap accent, punch-in on the lock. A short call-and-response: she hits a shoulder tick, the four catch it one beat later, then they lock together. End state: tight unison, she large in C-position.\n\n10.4-14.2s: [35mm track] Hard cut to a fast lateral track through the loft, still waist-up and close. The camera briefly whips behind a breathing sheer curtain, then comes out beside her. Tight unison footwork; she flips her long wavy hair and the camera makes one curved whip that travels with the hair, with a soft chime accent, sunlight scattering through the strands. The formation loosens for a short casual shoulder-roll, then locks again. She adds one sharp waist turn, jean hems flaring; the camera answers with a short whip, then settles. End state: locked unison, she large.\n\n14.2-16.8s: [50mm close-up] Hard cut to the only tight glamour close-up: her face from the asset, alive and charismatic, looking into the lens, soft window light on her skin, airy bangs moving slightly. A short push into her eyes. The four dancers stay soft and moving in the bright background. End state: her face large and sharp, living.\n\n16.8-21.6s: [35mm short arc, then a rise] Hard cut back to a waist-up medium, she still dominant and large. One single turn only - not a spin cycle - hair and jean hems swinging, and the camera makes a short arc that goes with the turn and stops. The four dancers half-orbit her and reform. They drop into a low stance together, then rise; the camera rises with the bodies. She hits a sharp arm accent and a traveling footwork phrase; they match in tight unison. End state: they are up and locked, she large.\n\n21.6-30.0s: [24mm loft into ending] Hard cut to the full loft, a brief wider start only long enough to read the sunlit space - the lead stays clearly readable in C-position, never tiny, four dancers around her. A steep, fast drop from a slightly high angle down to waist height as the dance gets bigger - footwork, a sharp waist turn - then a traveling lateral arc that goes with the turn. They hit one group gesture together. Low reverse-track across the oak floor, inches off the ground, the group advancing, camera speeding up with the beat, sun patches strobing past. On the final beat, a single bright chime accent and a fast crash-in onto the lead. She lands a powerful, playful pose in the window light, hair settling, butterflies of light on the floor; the four dancers stop around her at different heights, faces hidden. Camera stops dead. Hold like a fresh, luminous album cover. End. No text.",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "0bc3ce80-89af-4751-bc5b-9047de3cf9e2",
+          "size": 288888,
+          "file": "assets/sunlit-dance-loft-mv/input_images/image.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "阳光舞房MV-30s-清新版.mp4",
+          "resourceId": "db3af590-1e7d-4a77-9a6c-ea9a39e5124f",
+          "size": 84521040,
+          "file": "assets/sunlit-dance-loft-mv/output_videos/阳光舞房MV-30s-清新版.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "hiphop-warehouse-dancer",
+      "category": "dynamic-dance-hiphop",
+      "category_zh": "动态表现力",
+      "title_zh": "仓库 Hip-hop 独舞",
+      "scene": "跳舞场景",
+      "prompt": "A hip-hop dancer performing a complex routine in an abandoned warehouse, dramatic side lighting creating stark shadows, camera circling at ground level, concrete dust lifting with each move, urban graffiti walls in background, high energy",
+      "section_notes": [],
+      "output_notes": "动作连贯流畅",
+      "input_images": [],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "hiphop-warehouse-dancer.mp4",
+          "resourceId": "14aa42ae-5d0b-41de-baa0-84a367607ed7",
+          "size": 36241142,
+          "file": "assets/hiphop-warehouse-dancer/output_videos/hiphop-warehouse-dancer.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "monster-baby-ruins-flight",
+      "category": "dynamic-fast-motion",
+      "category_zh": "动态表现力",
+      "title_zh": "怪兽宝宝废墟飞行",
+      "scene": "多镜头快速运动场景",
+      "prompt": "镜头1-极特写(Extreme Close-up)，镜头聚焦于小怪兽背后的金属喷气背包喷口，伴随机械启动的脆响，耀眼的蓝色尾焰骤然喷发，强烈的蓝光瞬间照亮小怪兽的毛发和小宝宝圆瞪的双眼。\n镜头2-倾斜低角度仰拍/快速平移(Dutch Angle Low Tracking / Fast Pan)，强大的推力将地面的碎石和尘土猛烈掀向镜头，小怪兽紧紧护住胸前的小宝宝，两人化作一道蓝光拔地而起，斜向冲入巨大的废墟裂口。\n镜头3-穿越机视角/高速穿梭(FPV Drone Shot / High-Speed Tracking)，镜头紧贴两人的背影，在坠毁的巨大战机残骸与垂落的钢筋间极速穿梭，惊险地擦过生锈的机翼，画面充满强烈的失重感与压迫感。\n镜头4-主观视角/快速翻滚(POV / Barrel Roll)，从小宝宝的第一人称视角出发，画面跟随着小怪兽的规避动作进行360度快速翻滚，废墟顶部的神圣光柱与阴暗的岩壁在视线中剧烈交替闪烁。\n镜头5-甩镜头/侧面特写(Whip Pan / Profile Close-up)，镜头猛地甩向侧方，捕捉到小怪兽咬紧牙关的紧张表情，它猛地侧身，带着咯咯大笑、手舞足蹈小宝宝手舞足蹈。\n镜头6-垂直俯拍/极速俯冲(Vertical Top-Down / Dive)，镜头从悬崖高空垂直向下俯视，小怪兽拖着长长的蓝色尾焰直直坠向下方深邃的海洋，在即将触碰海面的瞬间极限拉升，强大的气流在海面上劈开一道巨大的白色浪痕，不要冲进海里。\n说明：可以生成音效，不要生成音乐",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "参考图3-废墟场景高清.png",
+          "resourceId": "78433460-85c9-45de-86af-b540800101ea",
+          "size": 1759650,
+          "file": "assets/monster-baby-ruins-flight/input_images/参考图3-废墟场景高清.png"
+        },
+        {
+          "name": "参考图4-宝宝三视图高清.png",
+          "resourceId": "6db07c67-9061-4f46-9d54-989ca2a94d49",
+          "size": 963132,
+          "file": "assets/monster-baby-ruins-flight/input_images/参考图4-宝宝三视图高清.png"
+        },
+        {
+          "name": "参考图2-怪兽三视图高清.png",
+          "resourceId": "8f06981e-7e2c-43a2-b1c5-5814db29e273",
+          "size": 1796066,
+          "file": "assets/monster-baby-ruins-flight/input_images/参考图2-怪兽三视图高清.png"
+        },
+        {
+          "name": "参考图1-合体高清.png",
+          "resourceId": "ba4c94c8-4a74-4f3a-ba5a-e37602895380",
+          "size": 2256997,
+          "file": "assets/monster-baby-ruins-flight/input_images/参考图1-合体高清.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "怪兽宝宝废墟飞行-30s.mp4",
+          "resourceId": "c22c5901-7826-45e6-a3cb-d0347f7fe329",
+          "size": 94585073,
+          "file": "assets/monster-baby-ruins-flight/output_videos/怪兽宝宝废墟飞行-30s.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "monster-baby-guofeng-flight",
+      "category": "dynamic-guofeng-restyle",
+      "category_zh": "动态表现力",
+      "title_zh": "国风瑞兽娃娃废墟飞行（同 Prompt 换风格）",
+      "scene": "多镜头快速运动场景·国风换风格",
+      "prompt": "镜头1-极特写(Extreme Close-up)，镜头聚焦于小怪兽背后的金属喷气背包喷口，伴随机械启动的脆响，耀眼的蓝色尾焰骤然喷发，强烈的蓝光瞬间照亮小怪兽的毛发和小宝宝圆瞪的双眼。\n镜头2-倾斜低角度仰拍/快速平移(Dutch Angle Low Tracking / Fast Pan)，强大的推力将地面的碎石和尘土猛烈掀向镜头，小怪兽紧紧护住胸前的小宝宝，两人化作一道蓝光拔地而起，斜向冲入巨大的废墟裂口。\n镜头3-穿越机视角/高速穿梭(FPV Drone Shot / High-Speed Tracking)，镜头紧贴两人的背影，在坠毁的巨大战机残骸与垂落的钢筋间极速穿梭，惊险地擦过生锈的机翼，画面充满强烈的失重感与压迫感。\n镜头4-主观视角/快速翻滚(POV / Barrel Roll)，从小宝宝的第一人称视角出发，画面跟随着小怪兽的规避动作进行360度快速翻滚，废墟顶部的神圣光柱与阴暗的岩壁在视线中剧烈交替闪烁。\n镜头5-甩镜头/侧面特写(Whip Pan / Profile Close-up)，镜头猛地甩向侧方，捕捉到小怪兽咬紧牙关的紧张表情，它猛地侧身，带着咯咯大笑、手舞足蹈小宝宝手舞足蹈。\n镜头6-垂直俯拍/极速俯冲(Vertical Top-Down / Dive)，镜头从悬崖高空垂直向下俯视，小怪兽拖着长长的蓝色尾焰直直坠向下方深邃的海洋，在即将触碰海面的瞬间极限拉升，强大的气流在海面上劈开一道巨大的白色浪痕，不要冲进海里。\n说明：可以生成音效，不要生成音乐",
+      "section_notes": [],
+      "output_notes": "与「怪兽宝宝废墟飞行」共用同一条 6 镜头 Prompt，仅将 4 张参考图 AI 改绘为国风神话朋克风格后重新生成：小怪兽→幼年貔貅/年兽（金色独角、朱砂眉纹、青铜鎏金机关背包，云雷纹+蓝色符文、莲花喷口），宝宝→年画娃娃（冲天鬏、眉心红痣、红刺绣肚兜），背景→崩塌的中式木构楼阁/战船废墟（朱红梁柱、斗拱飞檐、麻绳锁链，保留光柱与海景构图）。动作、运镜与节奏保持一致，验证了「换参考图不换 Prompt」的风格迁移工作流。happywan-prime 多图参考模式：1080P / 16:9 / 30s / 24fps，含音效无音乐。改绘参考图已去除生成水印。",
+      "input_images": [
+        {
+          "name": "国风参考图1-合体.png",
+          "size": 2861524,
+          "file": "assets/monster-baby-guofeng-flight/input_images/国风参考图1-合体.png"
+        },
+        {
+          "name": "国风参考图2-瑞兽三视图.png",
+          "size": 3012762,
+          "file": "assets/monster-baby-guofeng-flight/input_images/国风参考图2-瑞兽三视图.png"
+        },
+        {
+          "name": "国风参考图3-国风废墟场景.png",
+          "size": 2228094,
+          "file": "assets/monster-baby-guofeng-flight/input_images/国风参考图3-国风废墟场景.png"
+        },
+        {
+          "name": "国风参考图4-娃娃三视图.png",
+          "size": 1296577,
+          "file": "assets/monster-baby-guofeng-flight/input_images/国风参考图4-娃娃三视图.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "国风瑞兽娃娃废墟飞行-30s.mp4",
+          "size": 100268351,
+          "file": "assets/monster-baby-guofeng-flight/output_videos/国风瑞兽娃娃废墟飞行-30s.mp4"
+        }
+      ],
+      "source": "本地千问办公会话生成（happywan-prime，cn-beijing，任务 c2d5ef09-8986-4139-a15e-4561201e2df2）；原版案例见 monster-baby-ruins-flight"
+    },
+    {
+      "id": "hk-style-city-montage",
+      "category": "multishot-brand-event",
+      "category_zh": "多镜头与长片段节奏",
+      "title_zh": "港风潮酷城市混剪",
+      "scene": "品牌活动短片",
+      "prompt": "真人电影风格\n*无背景音乐，无字幕，仅保留音效\n\n01\n\n特写 ➔ 极速后拉（Crash Zoom Out）\n\n晨光穿透半山连廊，一位头戴复古银色耳机的潮酷女生闭眼随节奏轻微晃头，随即猛然睁眼看向镜头，嘴角扬起自信微笑；镜头极速后拉带出整条中环半山扶梯的流动人潮。\n\n侧逆光穿透绿植与金属雨棚，丁达尔光斑洒在人物发丝；高对比度冷暖对撞，倾斜对角线构图。\n\n闭眼瞬间的环境静音 ➔ 睁眼瞬间剧烈的低频下潜脉冲声（Sub-Drop），混杂极速后拉呼啸风声（Whoosh）。\n\n02\n\n中景 ➔ 侧向平行快移（Rapid Tracking）\n\n半山扶梯与石板街交错处，穿廓形西装的年轻滑板少年轻盈跳下台阶，与扶梯上端着咖啡的白领青年在画面中心形成错位对视，两人眼神碰撞瞬间均露出一丝会心笑意。\n\n浅景深，背景是中环标志性的高密度旧唐楼与复古绿色铁栏杆，层次分明的冷灰与翠绿色调。\n\n扶梯梯级循环滚动的机械嗡鸣、滑板砂纸摩擦与PU轮重重落地的“啪嗒”脆响、咖啡杯纸盖碰撞声。\n\n03\n\n特写 ➔ 垂直极速上摇（Tilt Up 冲刺转场）\n\n青年仰头将咖啡一饮而尽，喉结滚动，视线极速向上望去；镜头顺其视线垂直向上急速冲刺，穿过扶梯顶棚钢梁缝隙，直接冲向铜锣湾天际线。\n\n仰视仰角，建筑边缘形成强烈的几何透视汇聚线；金属钢构切割晨光，形成黑白分明的光栅剪影。\n\n人物短促急促的吸气声 ➔ 空气撕裂般的极速穿梭风声（Fast Swoosh）。\n\n04\n\n全景 ➔ 90°急速旋转俯冲（Spin Roll Down）\n\n镜头旋转穿出云层，俯冲落入铜锣湾时代广场十字路口；摩天巨厦外墙的裸眼3D曲面巨幕正爆发出炫彩粒子，街头潮流青年们驻足仰望，墨镜上倒映着流光溢彩。\n\n鱼眼超广角畸变，极度强化纵深压迫感；巨幕赛博霓虹蓝紫光与都市晨昏交织，科技感极强。\n\n巨型机械旋转的蜂鸣转场音（Riser + Glitch）、人群惊呼与数码粒子流动的清脆高频啸叫。\n\n05\n\n中近景 ➔ 极速向右甩镜（Whip Pan 转场）\n\n铜锣湾街头斑马线前，手持复古胶片机的混血少女突然转身，灿烂大笑，快速举起相机对准侧面；镜头顺着她转身的势能向右极速甩出动态模糊。\n\n高饱和街头胶片色调，背景巨型商业海报虚化，人物面部轮廓光立体通透。\n\n少女鞋底与柏油路面的急刹摩擦声、快门上弦的机械咬合齿轮声“咔哒”。\n\n06\n\n特写 ➔ 前景遮挡匹配（Match Cut）\n\n甩镜模糊中，一辆复古墨绿色双层“叮叮车”从右侧极速横穿画面充当自然遮挡；车身上金色的复古纹样擦过镜头瞬间切入车头前置视角。\n\n高速动态模糊切入实焦；经典香港怀旧墨绿与木质车身质感，复古质感拉满。\n\n厚重的电车车轮与铁轨挤压摩擦的尖锐金属声（Metal Grinding） ➔ 清脆通透的传统电车双响提示音：“叮——叮——！”\n\n07\n\n特写 ➔ 贴窗侧推（Push-in）\n\n叮叮车二层木窗推开，一位穿亚麻衬衫的青年把手臂伸出窗外感受风速，清风掀动他的发丝与车窗白纱帘，他闭眼享受都市穿行的快意，神情极度自由舒展。\n\n暖金色夕阳侧光穿透木质车窗，在车厢内投下斑驳光栅；复古暖调与柔和胶片颗粒。\n\n疾风灌入车厢的呼呼风噪、车厢木质结构的轻微摇晃吱呀声、远处铜锣湾商业区的模糊喧嚣。\n\n08\n\n特写 ➔ 闪光灯闪白遮罩（White Flash Cut）\n\n青年突然睁眼举起手机抓拍窗外，闪光灯亮起的刹那，整屏瞬间过曝爆白，光晕爆裂过渡。\n\n画面中心极致高光冲白，由暖金极速炸裂为耀眼纯白光晕。\n\n极具冲击力的高压闪光充能声 ➔ 快门释放的爆裂声“咔嚓——！”伴随强烈的低音重击（Impact Boom）。\n\n09\n\n鸟瞰顶视（God's Eye View） ➔ 垂直下坠\n\n闪白瞬间褪去，垂直俯瞰旺角弥敦道十字路口。红灯瞬间切绿，斑马线两侧汹涌的年轻潮人如潮水般同时迈步，鞋底在经典的黄色斑马线与“望左/望右”标语上交织成高速移动的几何阵列。\n\n极度工整的垂直几何俯拍，黄黑斑马线与黑白人流形成高反差视觉韵律。\n\n香港行人过路交通灯极速清脆的“哒哒哒哒哒哒”（加速蜂鸣音效）、海量人群踏步踩过柏油路的沉闷震动。\n\n10\n\n第一人称视角（FPV） ➔ 贴地穿梭穿越\n\n镜头化身极速FPV无人机，在旺角人潮缝隙中低空蛇形穿梭；迎面一对牵手的年轻男女嬉笑着侧身避让，女生回头挥手，眼神充满青春挑衅与张力。\n\n广角动态模糊，街旁参差错落的密宗招牌与霓虹灯箱形成强烈的视觉隧道感。\n\n人群擦肩而过的衣物摩擦风声、年轻男女清脆的欢笑声“Hey!”、近距离呼啸掠过的气流声。\n\n11\n\n仰视中景 ➔ 360°极速环绕升镜（Orbit & Rise）\n\n镜头瞬间穿透霓虹灯海直抵尖沙咀星光大道海岸；一位跑者在海边木质围栏前高高跃起腾空，镜头围绕其在半空进行360度极速旋转定格，背后维港巨幕般的繁华夜景瞬间展开。\n\n蓝调时刻向深邃黑夜过渡；璀璨天际线灯火如繁星爆裂，人物剪影边缘被海面反光与摩天楼激光勾勒出金色高光。\n\n跑者球鞋蹬地的发力闷响、跃至最高点时的短促滞空静音 ➔ 环绕旋转时的立体声环绕风鸣。\n\n12\n\n超广角全景 ➔ 极速大推冲入维港夜空（Fly-in to Horizon）\n\n跑者落地向前奔去，镜头顺着其动势如火箭般贴着海面极速前冲；维港两岸（中环IFC、尖沙咀K11）天际线彻夜通明，激光在夜空纵横交错，天星小轮划破水面拉出银白光轨，画面在最极致的繁华脉冲中定格。\n\n极致深蓝与璀璨金光交织，海面波光粼粼倒映两岸摩天大楼；天际线建筑线条利落锋锐，充满世界级大都会的未来活力。\n\n天星小轮低沉悠远的汽笛破空长鸣（Horn），海浪剧烈拍击花岗岩岸壁的哗然水声，最终收尾于一声清脆强劲的电子脉冲重音（Ending Hit）。",
+      "section_notes": [
+        "结合台词、动作和视线组织景别与切镜，部分原生 45 秒片段兼顾多镜头与叙事节奏。",
+        "场景：多镜头短剧、连续剧情片段。"
+      ],
+      "output_notes": "",
+      "input_images": [],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "港风潮酷城市混剪.mp4",
+          "resourceId": "10125908-676b-485e-98ee-61c22721f437",
+          "size": 105883621,
+          "file": "assets/hk-style-city-montage/output_videos/港风潮酷城市混剪.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "one-take-style-morph",
+      "category": "multishot-story",
+      "category_zh": "多镜头与长片段节奏",
+      "title_zh": "一镜到底画风异化",
+      "scene": "连续剧情片段",
+      "prompt": "[场景与影调全局]\n一镜到底长镜头（One-Take Continuous Shot），ARRI Alexa 电影级拍摄，24帧胶片调色，现代公寓置景。参考《怪奇物语》（Stranger Things）影调风格，带有浓厚的重度胶片颗粒感（Heavy Film Grain）、戏剧化冷暖对比光影、强烈的悬疑氛围。\n\n[主角设定]\n年轻女性主角（严格锁定参考图 ），结尾换上 3D 游戏战斗服与装备，眼神坚毅。\n\n[运镜与画风异化逻辑]\n全程一镜到底无缝衔接。镜头保持非常自然且有呼吸感的手持晃动（Natural Handheld Camera Movement），充满沉浸式第一人称视角体验。画风转换时伴随复古数字故障（Glitch）与闪烁光晕特效。\n\n[分镜头时间轴 - 一镜到底流畅连贯]\n\n地点 1 - 复古美式卧室（手机变异与抛扔）：\n一镜到底开场，POV 视角在现代卧室醒来，手机闹铃响起。一只手伸手拿起床头柜上的手机。手拿住手机的瞬间，手机屏幕和外壳在闪烁中流畅变异：写实实拍 -> 积木风 -> 3D游戏道具风 -> 瞬间变回写实实拍。主角被吓到，慌乱中猛地将手机扔飞摔在地上，紧接着手持镜头自然晃动着随主角快速转向，冲出卧室。\n\n地点 2 - 走廊狂奔（长镜头连续移动与空间异化）：\n镜头不间断，带着自然急促的手持晃动与动态模糊在家中走廊中一路狂奔。跑动的同时，整个走廊空间发生剧烈异化，两侧的墙壁、地板、走廊家具在闪烁中实时、连续地交替切换画风：3D游戏画风 -> Lego积木风 -> Minecraft像素方块风。\n\n地点 3 - 客厅拿钥匙（大钥匙道具剑变身）：\n长镜头直接顺畅地跟随镜头转身冲进客厅，停在茶几前。手伸手拿起桌上的一把小钥匙。手触碰钥匙的瞬间，爆发璀璨的魔法能量，钥匙在主角手中瞬间膨胀变大，直接变为一把“3D游戏风格的大钥匙道具剑”（主角的手始终握住钥匙剑柄）。\n\n地点 4 - 结尾（甩镜头切第三人称 & 挥剑动作）：\n镜头以极快且平滑的甩镜头（Whip-Pan）切出 POV 视角，毫无缝隙地定格为第三人称跟随镜头，自然地向后拉开并围绕女主角运动。此时背景中的客厅空间在闪烁中疯狂交替切换（3D游戏画风 -> Lego积木风 -> Minecraft像素方块风），同时画面以手持晃动镜头缓慢拉远，最终整个背景彻底定格为宏大的 3D 游戏世界。女主手握大钥匙道具剑，眼神凌厉，顺着镜头的自然运动向镜头猛烈挥剑击砍（升格）！",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "9e2b223f-9fc8-4344-a5ca-c686c2799383",
+          "size": 128844,
+          "file": "assets/one-take-style-morph/input_images/image.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "一镜到底画风异化.mp4",
+          "resourceId": "eb328ada-af5f-4fe7-8c42-add29e6c3e0d",
+          "size": 78658105,
+          "file": "assets/one-take-style-morph/output_videos/一镜到底画风异化.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "last-supper-45s",
+      "category": "instruction-complex-cinema",
+      "category_zh": "指令执行与视频编辑准确度",
+      "title_zh": "最后的晚餐 45s 原画背景版",
+      "scene": "复杂电影镜头",
+      "prompt": "时长：45 秒 画幅：16:9 风格：写实电影质感实拍、超现实心理剧、文艺复兴式构图。\n\n【参考素材映射】\n\n参考图 1 {{Mixed 13}} ：完整的文艺复兴修道院食堂。将此图作为精确的建筑布局、餐桌位置、灯光设计、窗户位置与视觉环境。严格参考图中的长桌，不要擅自改变这个桌子。\n\n参考图 2 {{Mixed 12}} ：年迈的电影导演。保留他确切的面容、白发、眼镜与外形。\n\n参考图 3： {{Mixed 11}} 编号 07 的女性仿生人。保留她确切的制服、面容与机械细节。\n\n参考图 4： 零 {{Mixed 10}} 半透明的日本虚拟偶像。保留她的全息质感与银白色长裙。\n\n参考图 5：卡尔（Carl） {{Mixed 9}} ，单色的 1940 年代私家侦探。保留他的黑白外观。\n\n参考图 6：低模奇幻勇者 {{Mixed 8}} 。保留他原始的 1990 年代多边形几何体与模糊贴图。\n\n参考图 7：中世纪圣殿骑士 {{Mixed 7}} 。保留他的钢甲、铁手套与头盔。\n\n参考图 8：云 {{Mixed 6}} ，京剧武生。保留他的戏曲脸谱、传统戏服、宝剑与背后长靠旗。\n\n参考图 9：穿月白旗袍的年轻女子 {{Mixed 5}} 。保留她的面容、发型与服装。\n\n参考图 10：沃洛佳（Volodya） {{Mixed 4}} ，苏联宇航员。保留他褪色的橙色宇航服与反光头盔。\n\n参考图 11：守夜人（超级英雄） {{Mixed 3}} 。保留他的深蓝披风、半脸面罩与疲惫的凡人眼睛。\n\n参考图 12：空（Kong） {{Mixed 2}} ，机械僧。保留他半人半青铜的脸与线缆念珠。\n\n参考图 13：小女孩 {{Mixed 1}} 。保留她确切的外形、发型。\n\n故事\n一位年迈的电影导演 {{Mixed 12}} ，在一间文艺复兴修道院食堂里召集他的造物们共进最后一顿晚餐。他宣布，他将关掉那台创造了他们世界的放映机。一个单色的黑色电影侦探 {{Mixed 9}} 打断了他，掏出一张照片——照片上拍的是导演自己的死亡，日期是明天。当宾客们开始恐慌时，导演揭示：他从来没有创造过站在餐桌尽头的那个小女孩 {{Mixed 1}} 。而她揭示出：导演本人，只是一个电影里的角色。\n\n环境\n一座宏伟的文艺复兴修道院食堂，灵感来自《最后的晚餐》。一条横贯画面的长餐桌，三扇巨大的拱形窗，窗外暴雨，暖色烛光，冷色月光，风化的石墙，带格纹的木制天花板，以及几处不起眼的废弃摄影棚设备。\n\n角色一致性\n使用所提供的参考图，保留所有角色的身份、服装、面容、比例与各自独特的视觉风格。\n\n年迈的导演 {{Mixed 12}} 始终位于绝对中心。 他的左侧坐五位角色，右侧坐五位。 小女孩 {{Mixed 1}} 站在餐桌远端。 卡尔 {{Mixed 9}} 完全是黑白色的。 其他所有角色保持彩色。零 {{Mixed 10}} 是半透明的。 奇幻勇者 {{Mixed 8}} 保持低模几何体。 仿生人 {{Mixed 11}} 的动作是机械式的。 圣殿骑士 {{Mixed 7}} 穿着沉重的钢甲。 云 {{Mixed 6}} 保留他的京剧脸谱与背后靠旗。 旗袍女子 {{Mixed 5}} 保留她那身月白色的裙子。 沃洛佳 {{Mixed 4}} 保留他的苏联橙色宇航服。 守夜人 {{Mixed 3}} 保留他的深蓝披风与疲惫的眼睛。 空 {{Mixed 2}} 保留他半青铜的脸与转动的线缆念珠。\n\n镜头 1 — 00:00–00:10\n对称大远景 · 缓慢推镜（这个场景不出现小女孩 {{Mixed 1}} ）\n\n一个完全对称的《最后的晚餐》构图。年迈的导演 {{Mixed 12}} 在长桌中央举起一杯酒。所有宾客都坐在原位。他用自然的中文普通话说话，声音疲惫而克制：\n导演： “我拍了你们一辈子。”\n短暂停顿。\n导演： “今晚，我们杀青。”\n\n女性仿生人 07 号 {{Mixed 11}} 仍在继续倒酒，没有停下。她看向导演 {{Mixed 12}} ，用完全认真的表情问： “先生，杀青是什么意思？需要我收拾餐具吗？”\n\n有几位角色不动声色地把头转向她。镜头缓缓向餐桌推进。\n\n镜头 2 — 00:10–00:19\n中景跟拍 · 跟随卡尔 \n\n卡尔 {{Mixed 9}} ，那个黑白颜色的 私家侦探，他慢慢把椅子向后推开，站起身。他站起来走到导演面前说： “导演先生，我想你还不能关机。”\n\n镜头跟随移动。年迈的导演 {{Mixed 12}} 说： “你有什么证据？”\n\n卡尔 {{Mixed 9}} 伸手探进风衣内侧，取出一张旧的黑白照片。他把照片稳稳地放在白色桌布上。\n\n镜头快速推向那张照片。\n\n照片上，正是这位年迈的导演 {{Mixed 12}} 坐在这张宴会桌前。照片背面有一行手写的中文：“他不是导演！”\n\n镜头 3 — 00:19–00:30\n快速反应剪辑 · 戏剧化电影剪辑\n\n一位中世纪圣殿骑士 {{Mixed 7}} 猛地从椅子上站起。他沉重的钢甲发出真实的金属声响，说 “谁敢伤害创造者？”\n\n硬切到云 {{Mixed 6}} ，局部特写他的手握紧了剑柄。硬切到守夜人 {{Mixed 3}} ，他缓缓抬起疲惫的眼睛，说： “也许，他早就死了。”\n\n硬切到导演 {{Mixed 12}} 看着卡尔 {{Mixed 9}} ，慢慢笑了。\n\n导演 {{Mixed 12}} ： “你们都搞错了一件事。我从来没有创造过那个女孩。”他指向幕布前（另一个场景）的小女孩，镜头立刻朝小女孩的方向甩出一个快速的甩镜。\n\n镜头 4 — 00:30–00:39\n\n中景拍摄小女孩 {{Mixed 1}} 站在幕布前，背对镜头。她回过头对着长桌场景里的导演说：“爷爷，您又忘了。您才是电影里的人。”\n\n镜头切换回那块巨大的空白投影幕。银幕上开始显现出一幅看起来像实时画面的影像——正是同一场宴会。银幕上的画面里，是同一张长桌子、同一批角色。然而在画面中央，坐在导演席上的不是那位年迈的导演，而是那个小女孩。\n\n这个影像应当像一段神秘的戏中戏，而不是一张简单的照片。\n\n镜头 5 — 00:39–00:45\n切到导演的极特写\n\n导演 {{Mixed 12}} 低头看着自己的手。他的指尖开始消散，化成一段段淡淡的半透明条带，像老胶片的片格。他先是困惑，随后是一种奇异的平静。\n\n导演 {{Mixed 12}} ： “那……谁来关机？”\n\n画外，小女孩 {{Mixed 1}} 轻声回答：“你呀。”\n\n导演缓缓抬眼，望向镜头。\n\n投影幕骤然变成一片纯白。\n\n切黑。\n\n只剩下老式机械放映机逐渐变慢、停下的声音。\n\n最后一声机械咔哒。\n\n结束。\n\n\n台词与声音\n所有台词都必须是自然的中文普通话，并具备准确的口型同步。\n\n区分不同角色的声音：导演疲惫的老年男声、卡尔干涩的黑色电影侦探腔、仿生人平静的机器人女声、骑士低沉浑厚的男声、超级英雄精疲力尽的声音、小女孩安静的孩子气声音。\n\n音效：\n\n窗外暴雨。 轻微的烛火噼啪。 老放映机的机械嗡鸣。 酒杯轻碰。 椅子在石地上刮擦。 金属盔甲移动。 照片落在桌面上。 结尾处极轻的机械放映机停机声。\n\n无背景音乐。 无旁白。 无字幕。 除实体照片上的手写字之外，无任何画面文字。 无水印。\n\n表演\n表演应当克制、细微、可信。\n\n避免夸张的戏剧化表演。\n\n侦探自信而神秘。\n\n导演疲惫，但从不恐惧。\n\n仿生人的提问应当以完全的真诚说出。\n\n小女孩最后的台词应当平静、近乎亲昵，而不是令人恐惧。\n\n整体感受应当是一部精致、超现实的心理惊悚片，带有出人意料的叙事反转。",
+      "section_notes": [
+        "指令响应准确，对参考输入可控性强，在高复杂场景下仍有惊艳表现，包括音频的指令响应；",
+        "视频编辑任务一如既往稳定准确",
+        "场景：复杂电影镜头、多参考镜头、视频编辑任务"
+      ],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "093aa7fa-d41f-404e-a841-1ba71de73f65",
+          "size": 1282533,
+          "file": "assets/last-supper-45s/input_images/image.png"
+        },
+        {
+          "name": "图13-小女孩.jpeg",
+          "resourceId": "f1b51fa2-e92c-4627-b85f-c67f38570b5a",
+          "size": 294896,
+          "file": "assets/last-supper-45s/input_images/图13-小女孩.jpeg"
+        },
+        {
+          "name": "图12-机械僧空.jpeg",
+          "resourceId": "1f209cf7-1f15-4cba-b04f-7560b7163c68",
+          "size": 304141,
+          "file": "assets/last-supper-45s/input_images/图12-机械僧空.jpeg"
+        },
+        {
+          "name": "图11-守夜人.jpeg",
+          "resourceId": "a9180c2e-e831-4192-bfaf-316d4af97ccd",
+          "size": 353185,
+          "file": "assets/last-supper-45s/input_images/图11-守夜人.jpeg"
+        },
+        {
+          "name": "图10-宇航员沃洛佳.jpeg",
+          "resourceId": "317acb03-4165-4537-b6cb-84d920431ef3",
+          "size": 408068,
+          "file": "assets/last-supper-45s/input_images/图10-宇航员沃洛佳.jpeg"
+        },
+        {
+          "name": "图09-月白旗袍女子.jpeg",
+          "resourceId": "55c43ea3-cedf-4f5b-9c70-0365d9e1312b",
+          "size": 262965,
+          "file": "assets/last-supper-45s/input_images/图09-月白旗袍女子.jpeg"
+        },
+        {
+          "name": "图08-京剧武生云.jpeg",
+          "resourceId": "31b6bd7e-ebd5-4110-a070-beacbcc7a2d6",
+          "size": 564462,
+          "file": "assets/last-supper-45s/input_images/图08-京剧武生云.jpeg"
+        },
+        {
+          "name": "图07-圣殿骑士.jpeg",
+          "resourceId": "0ba2917f-e318-4b3a-87d1-d2d353d5f0f4",
+          "size": 381548,
+          "file": "assets/last-supper-45s/input_images/图07-圣殿骑士.jpeg"
+        },
+        {
+          "name": "图06-低模勇者.jpeg",
+          "resourceId": "596b56b0-8eb9-4a02-9f4d-fe56a3d4ae31",
+          "size": 319339,
+          "file": "assets/last-supper-45s/input_images/图06-低模勇者.jpeg"
+        },
+        {
+          "name": "图05-侦探卡尔.jpeg",
+          "resourceId": "89566c09-c376-4b62-b5eb-f7d880f84a10",
+          "size": 516069,
+          "file": "assets/last-supper-45s/input_images/图05-侦探卡尔.jpeg"
+        },
+        {
+          "name": "图04-虚拟偶像零.jpeg",
+          "resourceId": "45a2bddf-5f18-4b95-9270-9a7e4cad25c5",
+          "size": 343436,
+          "file": "assets/last-supper-45s/input_images/图04-虚拟偶像零.jpeg"
+        },
+        {
+          "name": "图03-仿生人07.jpeg",
+          "resourceId": "d098f5e1-e50b-481b-9a2a-c2c8ae4edf37",
+          "size": 299553,
+          "file": "assets/last-supper-45s/input_images/图03-仿生人07.jpeg"
+        },
+        {
+          "name": "图02-年迈导演.jpeg",
+          "resourceId": "629a4f8c-602d-4f39-9c94-c0b5a11f9902",
+          "size": 507588,
+          "file": "assets/last-supper-45s/input_images/图02-年迈导演.jpeg"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "最后的晚餐-45s-原画背景版.mp4",
+          "resourceId": "a3a48269-7b6a-489b-8a48-ca99dfb029a2",
+          "size": 109543952,
+          "file": "assets/last-supper-45s/output_videos/最后的晚餐-45s-原画背景版.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "pets-halloween-parade",
+      "category": "instruction-multiref",
+      "category_zh": "指令执行与视频编辑准确度",
+      "title_zh": "萌宠万圣节街边游行",
+      "scene": "多参考镜头",
+      "prompt": "[图1][图2][图3][图4]写实毛发质感结合Q版大头短身比例的萌宠短片。图1、图2、图3、图4分别为四只可替换宠物，保留各自脸部、毛色、耳形和物种特征。四只均为约两头身至两头半身：脑袋大而圆，脖子短得几乎看不见，躯干圆滚滚，肩窄、腹部饱满，四肢粗短，后腿只在衣摆下露出短短一截。服装包裹紧凑的小身体，不生成成人肩宽、细长腰身或长腿。毛发、布料和街景保持真实质感。\n站位与方向：四只宠物直立站立面朝画面右侧，沿人行道向右行走，画面从右到左始终为图1、图2、图3、图4。图1走在最前，图4最后，保持小段间距，每只的脸、服装和脚步都能看清，不并成一排面对镜头，不超越、不换位。\n图1｜修女装扮：黑色长袖小袍，适配圆短身体，袍摆止于脚踝上方，露出双后爪。头戴黑色修女头纱，白色宽额带贴合额头，白色包边沿脸部开口延伸，黑纱从头部两侧垂至肩背，完整露出宠物面孔。胸前为宽大的白色方形胸片，中央一个黑色十字图案。两只前爪自然收在胸腹前，走动时小幅摆动。\n图2｜木乃伊装扮：米白色布条层层交叠，斜向缠绕躯干、双前肢和双后肢，布面带细小褶皱和轻微毛边。额头绕一圈米白布带，眼睛、鼻口及原生耳朵露出。颈前佩戴浅粉与淡紫拼色的小围兜，表面没有文字或商标。身体侧边垂下一条短布带，随步伐轻摆，不拖地、不缠脚。两只前爪微屈在身前。\n图3｜南瓜装扮：鲜橙色圆鼓鼓的南瓜连体套装，纵向分瓣线清晰，胸腹蓬松，衣服底部收拢，露出短后腿。胸前印黑色三角眼、三角鼻和缺齿笑嘴组成的南瓜脸。戴橙色包头软帽，帽顶一根绿色短南瓜蒂，颈口围一圈绿色尖叶领。宠物面孔从帽子前方完整露出，两只前爪随小步行走轻轻摆动。\n图4｜幽灵装扮：白色宽松连帽小罩袍，帽顶略尖，额头上方的白布印两枚黑色椭圆幽灵眼睛，真实宠物面孔从下方的大圆形开口完整露出，黑色图案不替代宠物眼睛。袖口宽松，衣摆呈柔软不规则尖角，长度高于地面，露出双后爪。两只前爪在胸腹前抱着一个小橙色南瓜糖果桶，桶面有黑色三角眼和笑嘴，抱稳不掉落。\n场景为白天普通街边，背景是大面积浅灰旧水泥墙，墙脚有少量自然污渍；图1图2图3图4直立站立走在路沿上方的人行道，前景为路沿和灰色沥青路面。开场最左边露出靠边停放在沥青路面的黑色轿车尾部和一截树干，行进后背景逐渐出现深灰色竖条铁门。保持自然柔和日光、真实毛发与布料质感，不添加魔法或卡通场景。四只宠物像在真实街边活动的迷你小毛团。\n镜头与动作：开场四只已经在小步行走，采用隔着一段距离的侧前方中远景，全身完整入画，上方保留大片墙面，下方看清人行道、路缘石和一部分马路。镜头与队伍平行向右平稳跟拍，保持距离，不推近、不拍脸部特写，主体不朝镜头走来。四只用短后腿交替迈出小步，身体轻轻上下起伏，圆脑袋随步伐微晃，披纱、布条和袍摆自然摆动。图1带头，后三只紧随，末尾仍继续向右走，不停下摆拍。\n四只全程直立行走，仅有两只前爪、两只后脚，尾巴符合各自物种，不添加人类手脚或额外肢体。装扮不改变物种，不生成真人修女、真实木乃伊或额外角色。无对白、无背景音乐、无旁白、无字幕、无水印。保留轻微脚步、布料摩擦及街道环境声。",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "8aaf53b6-d827-40d8-9551-bfb0e76715b9",
+          "size": 201406,
+          "file": "assets/pets-halloween-parade/input_images/image.png"
+        },
+        {
+          "name": "image.png",
+          "resourceId": "8ef4c463-36a2-4d73-8266-f4e493073286",
+          "size": 270134,
+          "file": "assets/pets-halloween-parade/input_images/image.png"
+        },
+        {
+          "name": "image.png",
+          "resourceId": "49393ca8-7907-4805-8ee6-6e53702cacd4",
+          "size": 229344,
+          "file": "assets/pets-halloween-parade/input_images/image.png"
+        },
+        {
+          "name": "image.png",
+          "resourceId": "5944947c-8b00-44a2-8bdd-02cb02d8d448",
+          "size": 254298,
+          "file": "assets/pets-halloween-parade/input_images/image.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "萌宠万圣节街边游行.mp4",
+          "resourceId": "7ba06d8c-d52e-4363-bb89-447e7b749ccc",
+          "size": 17392644,
+          "file": "assets/pets-halloween-parade/output_videos/萌宠万圣节街边游行.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "christmas-dance-character-swap",
+      "category": "video-edit-swap",
+      "category_zh": "指令执行与视频编辑准确度",
+      "title_zh": "圣诞舞蹈换人",
+      "scene": "视频编辑",
+      "prompt": "把[视频1]中主体替换成[图1]，完全复刻视频1的场景和人物动作和运镜，保持图片1长相不变，五官不变",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "6e56642f-46e0-4edf-acc9-97a9f317d79d",
+          "size": 240897,
+          "file": "assets/christmas-dance-character-swap/input_images/image.png"
+        }
+      ],
+      "input_videos": [
+        {
+          "name": "这个简单_喊你心肝圣诞跳给你看呗 _圣诞舞蹈跳起来了 _一学就会 _圣诞穿搭 _抖音玩法合伙人计划 _抖舞玩法模范生.mp4",
+          "resourceId": "cec1472f-219c-4b76-8a39-4fd663589c18",
+          "size": 2277255,
+          "file": "assets/christmas-dance-character-swap/input_videos/这个简单_喊你心肝圣诞跳给你看呗__圣诞舞蹈跳起来了__一学就会__圣诞穿搭__抖音玩法合伙人计划__抖舞玩法模范生.mp4"
+        }
+      ],
+      "output_videos": [
+        {
+          "name": "圣诞舞蹈换人-1080P.mp4",
+          "resourceId": "87bc023e-1755-4152-b1b5-bcab86092dae",
+          "size": 31802030,
+          "file": "assets/christmas-dance-character-swap/output_videos/圣诞舞蹈换人-1080P.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "make-it-flow",
+      "category": "product-ui-motion",
+      "category_zh": "商品与品牌文字",
+      "title_zh": "MAKE IT FLOW 创意软件宣传片",
+      "scene": "UI动效",
+      "prompt": "一支苹果产品宣传片质感的创意软件短片：精致 UI 在三维空间展开，窗口、时间线与素材卡片联动变形，穿插大字标题“MAKE IT FLOW”。转场大胆流畅，信息层次清楚，节奏有张力，配合精巧音效。",
+      "section_notes": [
+        "已测案例中，包装小字、品牌文字和店铺招牌呈现准确，UI 动效与 MG 动画节奏流畅。",
+        "场景：商品展示、包装特写、UI动效。"
+      ],
+      "output_notes": "",
+      "input_images": [],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "MAKE-IT-FLOW-创意软件宣传片.mp4",
+          "resourceId": "0a341c7a-dbba-4d53-918a-94bf2b071d6f",
+          "size": 17194844,
+          "file": "assets/make-it-flow/output_videos/MAKE-IT-FLOW-创意软件宣传片.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "stride-urban-runner",
+      "category": "product-showcase-ui",
+      "category_zh": "商品与品牌文字",
+      "title_zh": "STRIDE URBAN RUNNER 广告片",
+      "scene": "商品展示+UI动效",
+      "prompt": "画面风格： 欧美潮流运动品牌商业广告风格，电影级真人实拍质感，以冷蓝色城市背景与暖橙色夕阳形成冷暖对比，搭配粗体斜体英文字体、半透明商品信息卡片及橙色流光特效，整体具有速度感、力量感和高级商业视觉质感。\n镜头与动态：\n开场元素滑入： 镜头从夕阳下的城市天际线快速推进至楼顶，左上角“STRIDE”品牌标识、顶部导航栏及左侧“NEW ARRIVAL”“URBAN RUNNER”“LIGHTER / FASTER / DAILY”依次滑入画面，文字带有轻微的运动残影，归位后保持清晰稳定。\n人物与商品登场： 男性运动员从画面右侧助跑跃起，镜头以低机位快速跟拍，在人物腾空时切换为慢动作环绕运镜，突出运动鞋的鞋面纹理、橙色鞋跟及黑橙相间的鞋底结构。人物头发、衣服随运动自然摆动，橙色流光沿运动轨迹环绕鞋身。\n商品卖点展示： 右侧三张商品卖点卡片依次滑入，分别展示“Breathable Mesh”“Responsive Cushioning”“Durable Outsole”。卡片内的鞋面透气箭头向上流动，缓震鞋底轻微压缩回弹，耐磨鞋底局部旋转展示，配合相应的动态图标及光效。\n促销信息呈现： 左下方“LIMITED TIME OFFER”促销卡片弹入，橙色划线从左至右划过原价“$129”，促销价“$89”随鼓点放大弹出，“30% OFF”折扣贴纸快速旋转归位。“SHOP NOW”按钮亮起，橙色高光从左至右扫过按钮表面。底部“Free Shipping Over $59”“Easy Returns”“2-Year Warranty”服务保障信息依次浮现。\n收尾定格： 镜头快速拉远，运动员以参考图中的腾空姿态定格在画面中央，橙色流光环绕运动鞋缓慢流动，城市夕阳微微闪耀。所有文字、商品卡片、价格标签及购买按钮恢复至参考图中的位置和排版，完整海报停留3秒。\n氛围与音效： 富有节奏感的欧美电子运动广告BGM，搭配人物助跑时的脚步声、腾空时的破空声、流光掠过时的电子音效、商品卡片弹出时的清脆提示音及价格放大时的重低音鼓点，整体动画与音乐精准卡点。\n一致性要求： 全程保持参考图中的人物面部、服装、耳机、运动鞋颜色、材质、品牌标识及商品结构一致；所有英文文字、价格数字、折扣信息和商品卖点准确保留，不出现乱码、文字变形、信息遗漏或额外生成内容，最终画面与参考海报保持高度一致。",
+      "section_notes": [],
+      "output_notes": "",
+      "input_images": [
+        {
+          "name": "image.png",
+          "resourceId": "d53fde2c-d4e4-4ff5-95c0-efdf9c06940e",
+          "size": 11560088,
+          "file": "assets/stride-urban-runner/input_images/image.png"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "STRIDE-URBAN-RUNNER-广告片.mp4",
+          "resourceId": "44af1022-b499-4a5b-a9e6-1025eaeebeb7",
+          "size": 36168946,
+          "file": "assets/stride-urban-runner/output_videos/STRIDE-URBAN-RUNNER-广告片.mp4"
+        }
+      ],
+      "source": "钉钉文档《[内]Happywan案例参考》"
+    },
+    {
+      "id": "unbox-outfit-no-brand",
+      "category": "product-unbox-outfit",
+      "category_zh": "商品与品牌文字",
+      "title_zh": "无品牌开箱穿搭广告（15s）",
+      "scene": "开箱+单品特写+穿搭转场",
+      "prompt": "15秒潮流开箱穿搭短片，全程纯白影棚背景，16:9横屏。0-3秒：一个普通的棕色牛皮纸纸箱居中放置，箱体无任何文字、logo或图案，箱盖自动向上掀开（全程无人手出现），从箱中依次自动飞出以下五件单品并在空中排成一排：图1的黑色大理石纹阔腿裤（彩虹色编织抽绳）、图2的红色双肩包、图3的酒红色LA棒球帽、图4的黑色圆领卫衣（白色肩袖条纹）、图5的黑白板鞋。快速闪切镜头挨个划过每件单品，轻快鼓点节奏起。3-6秒：各单品细节特写，侧光勾勒轮廓突出质感：裤子的水洗纹理与彩色抽绳、背包的拉链与圆形星标、帽子上的白色LA刺绣、卫衣的白色条纹、板鞋的白色三条纹与生胶大底。6-12秒：一位气质酷飒的长发女生站在纯白影棚中，通过利落的快速转场一件接一件依次穿上这些单品：先穿黑色卫衣与黑色阔腿裤，转场背上红色双肩包，再转场戴上酒红色LA棒球帽，最后转场脚踩黑白板鞋，展示完整穿搭并摆出酷感姿势。12-15秒：五件单品整齐排列与身穿全套穿搭的女生同框集合展示，每件单品只出现一次、不重复，鼓点收尾，画面干净收束。严格约束：全片只能出现上述图片素材中的五件服装单品与一个无品牌素色纸箱，禁止出现其他任何产品；纸箱与画面中不得出现任何平台名称、平台logo或文字标语；箱子自动打开，全程不出现手部；全片无人声、无旁白、无画外音，仅有轻快鼓点背景音乐；产品外观、颜色与参考图保持一致。",
+      "section_notes": [],
+      "output_notes": "happywan-prime 多图参考模式一次成片：1080P / 16:9 / 15s / 24fps。素色无字纸箱自动开盖（全程无手部），5 件单品依次飞出排开快速闪切 → 侧光细节特写 → 长发女生逐件转场穿搭 → 全品集合收尾；纯白影棚，仅鼓点 BGM、无人声无旁白。Prompt 中以约束条款显式禁止额外产品、品牌文字与手部出现，可作为去品牌化电商开箱模板复用。",
+      "input_images": [
+        {
+          "name": "图1-黑色大理石纹阔腿裤.jpg",
+          "size": 586384,
+          "file": "assets/unbox-outfit-no-brand/input_images/图1-黑色大理石纹阔腿裤.jpg"
+        },
+        {
+          "name": "图2-红色双肩包.jpg",
+          "size": 34962,
+          "file": "assets/unbox-outfit-no-brand/input_images/图2-红色双肩包.jpg"
+        },
+        {
+          "name": "图3-酒红色LA棒球帽.jpg",
+          "size": 30298,
+          "file": "assets/unbox-outfit-no-brand/input_images/图3-酒红色LA棒球帽.jpg"
+        },
+        {
+          "name": "图4-黑色圆领卫衣.jpg",
+          "size": 62203,
+          "file": "assets/unbox-outfit-no-brand/input_images/图4-黑色圆领卫衣.jpg"
+        },
+        {
+          "name": "图5-黑白板鞋.jpg",
+          "size": 120461,
+          "file": "assets/unbox-outfit-no-brand/input_images/图5-黑白板鞋.jpg"
+        }
+      ],
+      "input_videos": [],
+      "output_videos": [
+        {
+          "name": "开箱穿搭广告-无品牌-15s.mp4",
+          "size": 36958218,
+          "file": "assets/unbox-outfit-no-brand/output_videos/开箱穿搭广告-无品牌-15s.mp4"
+        }
+      ],
+      "source": "本地千问办公会话生成（happywan-prime，cn-beijing，任务 7d5fac03-c370-452a-bff8-3b73eccc4d57）"
+    }
+  ]
+}

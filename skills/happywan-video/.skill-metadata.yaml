@@ -1,0 +1,97 @@
+examples:
+  - id: text-to-video
+    title:
+      zh: 文生视频
+      en: Text to video
+    description:
+      zh: 从文字生成短片并指定输出参数
+      en: Generate a clip from text with explicit settings
+    prompt:
+      zh: |-
+        用 happywan-prime 把下面的分镜生成视频：{{分镜描述}}。输出 720P、16:9、5 秒、MP4，保留音轨并同时保存 JPEG 尾帧。
+      en: |-
+        Generate a video with happywan-prime from this storyboard: {{storyboard}}. Output a 5-second 720P, 16:9 MP4 with audio and save the final frame as JPEG.
+  - id: keyframes
+    title:
+      zh: 首尾帧生视频
+      en: Animate keyframes
+    description:
+      zh: 可使用首帧、尾帧或同时使用两帧
+      en: Use the first frame, the last frame, or both
+    prompt:
+      zh: |-
+        用 happywan 把首帧 {{首帧图片}} 和尾帧 {{尾帧图片}} 连成一段视频，中间运动为 {{运动描述}}。生成 8 秒、1080P、比例自适应。若只填写一张图，按填写的位置使用，不要补另一张。
+      en: |-
+        Use happywan to connect the first frame {{first frame image}} and last frame {{last frame image}} with this movement: {{motion description}}. Generate 8 seconds at 1080P with adaptive aspect ratio. If only one image is provided, use its specified position without inventing the other frame.
+  - id: multimodal-reference
+    title:
+      zh: 多模态参考生视频
+      en: Multimodal reference
+    description:
+      zh: 组合参考图、视频和音频
+      en: Combine image, video, and audio references
+    prompt:
+      zh: |-
+        用 happywan-prime 参考 {{参考图}}、{{参考视频}}、{{参考音频}} 生成新片。用图1的主体、视频1的运镜和音频1的节奏，720P、9:16、10 秒。
+      en: |-
+        Use happywan-prime to create a new clip from {{reference image}}, {{reference video}}, and {{reference audio}}. Use image 1's subject, video 1's camerawork, and audio 1's rhythm. Generate 10 seconds at 720P in 9:16.
+  - id: edit-video
+    title:
+      zh: 视频编辑
+      en: Edit a video
+    description:
+      zh: 保留自适应比例，按提示词编辑视频
+      en: Edit a clip according to instructions with adaptive aspect ratio
+    prompt:
+      zh: |-
+        用 happywan 编辑 {{待编辑视频}}：{{编辑要求}}。比例自适应、时长跟随源视频、1080P、MOV、不输出音轨。
+      en: |-
+        Use happywan to edit {{source video}} as follows: {{editing instructions}}. Use adaptive aspect ratio and source-following duration. Output a 1080P MOV without an audio track.
+  - id: extend-video
+    title:
+      zh: 视频延长
+      en: Extend a video
+    description:
+      zh: 按剧情延伸视频，单向延长返回新增片段
+      en: Extend a storyline and receive the new segment for a one-way extension
+    prompt:
+      zh: |-
+        用 happywan-prime 将 {{原视频}} 向后延长 6 秒：{{后续剧情}}。比例自适应，720P，保存新增片段。
+      en: |-
+        Use happywan-prime to extend {{source video}} forward in time by 6 seconds: {{next action}}. Use adaptive aspect ratio and 720P, and save the added segment.
+  - id: token-plan-generate
+    title:
+      zh: Token Plan 套餐生成
+      en: Generate on Token Plan
+    description:
+      zh: 用 Token Plan 套餐额度调用 happywan 生成视频，可随时切回按量付费
+      en: Generate with happywan using Token Plan quota; switch back to pay-as-you-go anytime
+    prompt:
+      zh: |-
+        用 Token Plan 模式调用 happywan 生成视频：{{视频描述}}。720P、16:9、5 秒。我已在本地配置 sk-sp- 开头的套餐 Key。
+      en: |-
+        Generate a video with happywan in Token Plan mode: {{video description}}. 720P, 16:9, 5 seconds. My sk-sp- subscription key is configured locally.
+  - id: optimize-prompt
+    title:
+      zh: 优化视频提示词
+      en: Optimize a video prompt
+    description:
+      zh: 补足动作、镜头、素材用途和声音，不提交生成
+      en: Refine action, camerawork, asset roles, and sound without generating a video
+    prompt:
+      zh: |-
+        把这份创意优化成可直接用于 HappyWan 的提示词：{{创意或提示词初稿}}。保留原台词和素材用途，只输出优化稿，不生成视频。
+      en: |-
+        Turn this idea into a HappyWan-ready prompt: {{idea or prompt draft}}. Keep the original dialogue and asset roles. Return only the revised prompt; do not generate video.
+  - id: whitebox-preview
+    title:
+      zh: 制作白模预演
+      en: Create a whitebox previs
+    description:
+      zh: 检查布局、动作与运镜，交付预演视频和可编辑场景
+      en: Check layout, motion, and camerawork in a preview video and editable scene
+    prompt:
+      zh: |-
+        根据 {{创意或分镜}} 制作 {{时长}} 秒、{{画幅}} 的白模预演，用不同颜色区分主体。交付预演视频和可编辑场景，先不生成成片。
+      en: |-
+        Make a {{duration}}-second, {{aspect ratio}} whitebox previs from {{idea or storyboard}}. Color-code the subjects and deliver a preview video and editable scene without generating the final video.
